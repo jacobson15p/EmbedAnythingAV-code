@@ -4,10 +4,6 @@
 [![Paper](https://img.shields.io/badge/Paper-PDF-blue.svg)](https://arxiv.org/pdf/2611.35159)
 [![Project Page](https://img.shields.io/badge/Project-Page-green.svg)](https://jacobson15p.github.io/embedanythingav/)
 
-Philip Jacobson, Xin Ye, Jiaming Liu, Sungheon Park, Xinyue Wang, Zhen Li, Yimeng Zhang, Burhan Yaman
-
-Uber AV Labs
-
 <p align="center">
   <img src="assets/teaser.jpg" alt="EmbedAnythingAV embeds text, camera video, LiDAR, radar, and ego trajectory into a unified driving embedding for cross-modal retrieval." width="100%"/>
 </p>
